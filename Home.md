@@ -40,7 +40,6 @@ La solución está construida con:
 ## 📌 Tecnologías usadas
 - **Frontend**: Vue 3, Vite, Pinia, Vue Router, TypeScript  
 - **Backend**: Node.js, Express, Prisma, SQLite  
-- **Infraestructura**: Docker Compose (frontend, backend, DB)  
 - **Documentación**: UML con PlantUML
 
 ---
