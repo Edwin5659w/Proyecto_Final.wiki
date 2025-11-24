@@ -1,8 +1,8 @@
 # Proyecto Final – StyleHub 👗🛒
 
-## 📌 Enunciado
-StyleHub es una aplicación web diseñada como proyecto académico para ofrecer a los usuarios una plataforma interactiva de moda y estilo.  
-El sistema permite explorar un catálogo de productos, visualizar detalles, gestionar un carrito de compras, realizar pedidos y administrar perfiles de usuario.  
+## 🤖 Introducción
+
+Este repositorio implementa un sistema de comercio electrónico académico llamado StyleHub, cuyo propósito es permitir a los usuarios explorar un catálogo de productos, gestionar un carrito de compras, realizar pedidos y administrar su perfil. El backend está construido con Node.js, TypeScript y Prisma sobre SQLite, modelando entidades como usuarios, productos, categorías, carritos y órdenes. El frontend está desarrollado en Vue 3 con Pinia y Router, estructurado en componentes, vistas y stores que encapsulan la lógica de autenticación, gestión de productos y carrito. El proyecto responde a la necesidad de aplicar buenas prácticas de arquitectura fullstack, separación de capas (componentes, vistas, servicios, store), y documentación UML para representar la interacción entre frontend y backend en un entorno académico.
 
 La solución está construida con:
 - **Frontend**: Vue 3 + Vite + Pinia + Router
